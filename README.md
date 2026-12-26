@@ -1,326 +1,282 @@
-# 👋 Hi, I'm Samir Thakur
+<div align="center">
 
-### MSc AI & ML Student at IIIT Lucknow | Aspiring AI/ML Engineer
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Samir%20Thakur&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20%7C%20GenAI%20%7C%20RAG%20%7C%20AI%20Agents&descAlignY=55&descSize=18)
+
+<a href="https://github.com/thakursamir0000-star"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Generative+AI+%7C+LLM+Applications;RAG+%7C+LangGraph+%7C+AI+Agents;MSc+AI+%26+ML+%40+IIIT+Lucknow;From+Experimentation+to+Production" alt="Typing SVG" /></a>
+
+![IIIT Lucknow](https://img.shields.io/badge/MSc%20AI%20%26%20ML-IIIT%20Lucknow-6A0DAD?style=for-the-badge&logo=googlescholar&logoColor=white)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samir-thakur-829162381/)
+[![Email](https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thakursamir0000@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-5B21B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thakursamir0000-star)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-8A2BE2?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/samirthakur345)
+
+![Profile Views](https://komarev.com/ghpvc/?username=thakursamir0000-star&color=6a0dad&style=for-the-badge&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/thakursamir0000-star?color=6a0dad&style=for-the-badge&label=FOLLOWERS)
+![Stars](https://img.shields.io/github/stars/thakursamir0000-star?color=6a0dad&style=for-the-badge&label=STARS)
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-🎓 Currently pursuing an **MSc in Artificial Intelligence & Machine Learning at IIIT Lucknow**
+I'm an **MSc Artificial Intelligence & Machine Learning student at IIIT Lucknow**, building practical AI systems and taking them **from experimentation to production**.
 
-🚀 Interested in building practical **AI, Machine Learning, Deep Learning, and Generative AI applications**
+My core focus areas:
 
-📄 Built AI-powered applications using **LLMs, Retrieval-Augmented Generation (RAG), embeddings, and vector databases**
-
-📝 Developed an **abstractive text summarization system using BART and Hugging Face Transformers**
-
-🧩 Exploring **AI agents, multi-agent systems, agentic workflows, and production AI applications**
-
-⚙️ Interested in taking AI systems from **experimentation to production**
-
-📚 Strong foundation in **Machine Learning, Deep Learning, Mathematics, Probability, Statistics, and Data Science**
-
-🌱 Currently focused on learning **production AI systems, cloud technologies, MLOps, AI governance, and agentic AI workflows**
+- 🤖 Generative AI and LLM applications
+- 🔍 Retrieval-Augmented Generation (RAG) and semantic search
+- 🧠 AI agents and multi-agent systems
+- 📊 Machine Learning, Deep Learning and NLP
+- ⚙️ AI backends with FastAPI
+- 🚀 MLOps and production AI systems
 
 ---
 
-# 🚀 Featured Projects
+## 🛠️ Tech Stack
 
-## 📄 AI-Powered Document / PDF Question Answering
+**Languages**
+![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=A78BFA)
+![C++](https://img.shields.io/badge/C%2B%2B-000000?style=flat-square&logo=cplusplus&logoColor=A78BFA)
+![SQL](https://img.shields.io/badge/SQL-000000?style=flat-square&logo=sqlite&logoColor=A78BFA)
 
-### Retrieval-Augmented Generation (RAG) Application
+**AI / Machine Learning**
+![PyTorch](https://img.shields.io/badge/PyTorch-000000?style=flat-square&logo=pytorch&logoColor=A78BFA)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-000000?style=flat-square&logo=tensorflow&logoColor=A78BFA)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-000000?style=flat-square&logo=scikitlearn&logoColor=A78BFA)
+![XGBoost](https://img.shields.io/badge/XGBoost-000000?style=flat-square&logo=xgboost&logoColor=A78BFA)
+![Pandas](https://img.shields.io/badge/Pandas-000000?style=flat-square&logo=pandas&logoColor=A78BFA)
+![NumPy](https://img.shields.io/badge/NumPy-000000?style=flat-square&logo=numpy&logoColor=A78BFA)
 
-Built an AI application that allows users to upload and interact with documents using natural language.
+**Generative AI**
+![LangGraph](https://img.shields.io/badge/LangGraph-000000?style=flat-square&logo=langgraph&logoColor=A78BFA)
+![LangChain](https://img.shields.io/badge/LangChain-000000?style=flat-square&logo=langchain&logoColor=A78BFA)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-000000?style=flat-square&logo=huggingface&logoColor=A78BFA)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-000000?style=flat-square&logo=chroma&logoColor=A78BFA)
+![Groq](https://img.shields.io/badge/Groq-000000?style=flat-square&logo=groq&logoColor=A78BFA)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=A78BFA)
 
-Instead of sending an entire document directly to an LLM, the system retrieves the most relevant sections of the document and provides them as context to generate an answer.
+**Backend & Databases**
+![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=A78BFA)
+![Streamlit](https://img.shields.io/badge/Streamlit-000000?style=flat-square&logo=streamlit&logoColor=A78BFA)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=A78BFA)
+![Redis](https://img.shields.io/badge/Redis-000000?style=flat-square&logo=redis&logoColor=A78BFA)
+![DuckDB](https://img.shields.io/badge/DuckDB-000000?style=flat-square&logo=duckdb&logoColor=A78BFA)
 
-### 🧠 RAG Pipeline
-
-```text
-PDF / Document
-        ↓
-Text Extraction
-        ↓
-Text Chunking
-        ↓
-Embedding Generation
-        ↓
-Vector Database
-        ↓
-User Question
-        ↓
-Semantic Search
-        ↓
-Relevant Context Retrieval
-        ↓
-LLM
-        ↓
-Final Answer
-```
-
-### Key Features
-
-* Document and PDF processing
-* Text extraction
-* Text chunking
-* Semantic search
-* Embedding generation
-* Vector similarity search
-* Retrieval-Augmented Generation
-* Context-aware answers
-
-### 💻 Tech Stack
-
-`Python` • `LLMs` • `RAG` • `Embeddings` • `Vector Databases` • `Semantic Search`
+**DevOps & Tooling**
+![Docker](https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=A78BFA)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-000000?style=flat-square&logo=githubactions&logoColor=A78BFA)
+![Prometheus](https://img.shields.io/badge/Prometheus-000000?style=flat-square&logo=prometheus&logoColor=A78BFA)
+![Grafana](https://img.shields.io/badge/Grafana-000000?style=flat-square&logo=grafana&logoColor=A78BFA)
+![DVC](https://img.shields.io/badge/DVC-000000?style=flat-square&logo=dvc&logoColor=A78BFA)
+![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=A78BFA)
 
 ---
 
-## 📝 Text Summarization using BART
+## 🧠 AI / ML Expertise
 
-### AI-Powered Abstractive Text Summarization
-
-Developed an AI-powered text summarization application using the **BART Transformer architecture**.
-
-The project performs **abstractive summarization**, meaning the model generates new concise text rather than simply extracting sentences from the original document.
-
-### Key Features
-
-* Abstractive text summarization
-* Transformer-based text generation
-* Long-text processing
-* Streamlit web interface
-* Downloadable summaries
-* Summary statistics
-* Compression ratio calculation
-
-### 🧠 Model
-
-**BART — Bidirectional and Auto-Regressive Transformers**
-
-The model is based on:
-
-`facebook/bart-large-cnn`
-
-### Application Flow
-
-```text
-Input Text
-    ↓
-Text Preprocessing
-    ↓
-BART Tokenization
-    ↓
-Transformer Encoder-Decoder
-    ↓
-Generated Summary
-    ↓
-Statistics & Download
-```
-
-### 💻 Tech Stack
-
-`Python` • `PyTorch` • `Hugging Face Transformers` • `BART` • `NLP` • `Streamlit` • `Docker`
-
-### 🔗 Project Links
-
-**GitHub Repository:**
-https://github.com/thakursamir0000-star/Abstractive-Text-Summarization-using-Transformers
-
-**Live Application:**
-https://huggingface.co/spaces/samirthakur345/bart_summarizer_project
+| Domain | What I work with | Seen in |
+|---|---|---|
+| LLM Engineering | Model routing, provider fallback, cost and latency tracking | [LLM Gateway](https://github.com/thakursamir0000-star/LLM_Gateway) |
+| Fine-Tuning | LoRA, QLoRA, 4-bit quantization | [Text-to-SQL](https://github.com/thakursamir0000-star/Text_to_SQL) |
+| RAG | Hybrid retrieval, reranking, checked citations | [NovaBot](https://github.com/thakursamir0000-star/NovaBot) |
+| AI Agents | LangGraph orchestration, tool calling, MCP | [Multi-Agent Data Analyst](https://github.com/thakursamir0000-star/multi-agent-data-analyst) |
+| NLP | Transformers, abstractive summarization, ROUGE evaluation | [Text Summarization](https://github.com/thakursamir0000-star/Abstractive-Text-Summarization-using-Transformers) |
+| Machine Learning | Feature engineering, cross-validation, gradient boosting | [Real Estate](https://github.com/thakursamir0000-star/Real-Estate-Data-Science-Application) |
+| MLOps | DVC pipelines, experiment tracking | [ML Pipeline](https://github.com/thakursamir0000-star/MLOps_complete_MLpipeline) |
 
 ---
 
-# 🧩 AI Agents & Multi-Agent Systems
+## 🚀 Featured Projects
 
-I am actively exploring **AI agents and multi-agent workflows** for building more capable AI applications.
+<details>
+<summary><b>🌐 LLM Gateway — One API for Multiple LLM Providers</b></summary>
+<br>
 
-My current areas of interest include:
+An OpenAI-compatible gateway that picks the model and provider for each request and falls back when a provider fails.
 
-* Agentic workflows
-* Multi-agent collaboration
-* Tool calling
-* LLM orchestration
-* Retrieval agents
-* AI automation
-* Memory systems
-* Guardrails
-* AI governance
-* Human-in-the-loop AI
+| Aspect | Detail |
+|---|---|
+| Stack | FastAPI, PostgreSQL, Redis, Docker, Prometheus, Grafana |
+| Key features | Model routing, provider fallback, rate limits, daily budgets |
+| Observability | Tokens, cost, latency and route decision recorded for every call |
+| Status | Complete and tested locally; not deployed |
+| Demo | [Watch the video](https://drive.google.com/file/d/1EL4E7kpm1b9NwMxZKVpRxc1IzdKutJwF/view?usp=sharing) |
+| Repository | [View on GitHub](https://github.com/thakursamir0000-star/LLM_Gateway) |
 
-### General Multi-Agent Workflow
+</details>
 
-```text
-User Request
-      ↓
-Coordinator Agent
-      ↓
- ┌────┼─────┐
- ↓    ↓     ↓
-Research  Retrieval  Analysis
- Agent     Agent      Agent
- └────┼─────┘
-      ↓
-Final Response Agent
-      ↓
-User
-```
+<details>
+<summary><b>🗄️ Text-to-SQL — Fine-Tuned Small Language Model</b></summary>
+<br>
 
-The goal is to build AI systems where specialized agents can collaborate on different parts of a task.
+Turns English questions into SQLite queries with a LoRA fine-tuned Qwen2.5-Coder-1.5B.
 
----
+| Aspect | Detail |
+|---|---|
+| Stack | Python, Qwen2.5-Coder, LoRA, GGUF quantization, Streamlit |
+| Result | 61.43% execution accuracy on the Spider test set (53.05% untuned) |
+| Serving | Runs on a laptop CPU, 2.93 s median, no API cost |
+| Demo | [Watch the video](https://drive.google.com/file/d/1rVy6YfydEdTmbPMgTa4ORpx5-NWa3sNc/view?usp=sharing) |
+| Repository | [View on GitHub](https://github.com/thakursamir0000-star/Text_to_SQL) |
 
-# 🤖 Generative AI & RAG
+</details>
 
-My main areas of exploration include building practical LLM applications.
+<details>
+<summary><b>🤖 Multi-Agent Data Analyst</b></summary>
+<br>
 
-### Technologies and Concepts
+Upload a CSV or Excel file, ask questions in plain English, and specialized agents plan, compute, analyze and verify the answer.
 
-* Large Language Models
-* Prompt Engineering
-* Retrieval-Augmented Generation
-* Embeddings
-* Vector Databases
-* Semantic Search
-* Document Intelligence
-* AI Agents
-* Multi-Agent Systems
-* LLM Evaluation
-* Hallucination Detection
-* AI Governance
+| Aspect | Detail |
+|---|---|
+| Stack | LangGraph, Groq, Streamlit, DuckDB, Pandas, MCP |
+| Agents | Planner, Coder, Analyst, Critic, plus human input when needed |
+| Safety | Generated code runs in a separate, killable process; SQL is read-only |
+| Demo | [Open the live app](https://multi-agent-data-analyst-qyzldehynt3vfjoyjumvev.streamlit.app/) |
+| Repository | [View on GitHub](https://github.com/thakursamir0000-star/multi-agent-data-analyst) |
 
----
+</details>
 
-# 🧠 Machine Learning & Deep Learning
+<details>
+<summary><b>📚 NovaBot — AI Book Assistant</b></summary>
+<br>
 
-I have worked with multiple machine learning and deep learning approaches, including:
+Upload any PDF book and get answers with citations to the pages they came from.
 
-### Machine Learning
+| Aspect | Detail |
+|---|---|
+| Stack | Streamlit, ChromaDB, BM25, Sentence Transformers, Groq |
+| Retrieval | Hybrid search (BM25 + embeddings) with optional cross-encoder reranking |
+| Result | 37–38 of 38 evaluation questions answered correctly across runs |
+| Demo | [Open the live app](https://novabot-hmfpdexedmytfg6ikpju3p.streamlit.app/) |
+| Repository | [View on GitHub](https://github.com/thakursamir0000-star/NovaBot) |
 
-* Regression
-* Classification
-* Feature Engineering
-* Model Evaluation
-* Ensemble Learning
-* Gradient Boosting
+</details>
 
-### Deep Learning
+<details>
+<summary><b>💳 AI Spend Insights Bot</b></summary>
+<br>
 
-* Neural Networks
-* LSTM
-* Transformer Architectures
-* Sequence Modeling
-* NLP Models
+A personal finance assistant that categorizes transactions, detects anomalies and answers questions about spending.
 
-### Time-Series Forecasting
+| Aspect | Detail |
+|---|---|
+| Stack | Python, Pandas, Streamlit, Plotly, Groq, QLoRA |
+| Accuracy | Every number is computed in Pandas, not by the LLM |
+| Privacy | Personal identifiers are masked before text reaches the LLM |
+| Demo | [Open the live app](https://4svb3d4a3caa4seimrygxv.streamlit.app/) |
+| Repository | [View on GitHub](https://github.com/thakursamir0000-star/spend-ai-) |
 
-* Sliding Window Modeling
-* Lag Features
-* Temporal Dependencies
-* Residual Learning
-* Forecast Evaluation
+</details>
 
----
+<details>
+<summary><b>🏘️ Gurgaon Real Estate — Price Prediction &amp; Recommendations</b></summary>
+<br>
 
-# 🛠️ Complete Tech Stack
+An end-to-end data science project on about 3,500 property listings.
 
-## 💻 Programming Languages
+| Aspect | Detail |
+|---|---|
+| Stack | Scikit-learn, XGBoost, Pandas, Plotly, Streamlit |
+| Features | Price ranges, prediction explanations, sector map, two recommenders |
+| Evaluation | 10-fold cross-validation |
+| Demo | [Open the live app](https://real-estate-data-science-application-3gbgmpmtnuetxhuvrracam.streamlit.app/) |
+| Repository | [View on GitHub](https://github.com/thakursamir0000-star/Real-Estate-Data-Science-Application) |
 
-`Python` • `SQL` • `C++`
+</details>
 
-## 🤖 Machine Learning & Deep Learning
+<details>
+<summary><b>📝 Abstractive Text Summarization using Transformers</b></summary>
+<br>
 
-`PyTorch` • `TensorFlow` • `Scikit-learn` • `XGBoost`
+Summarizes articles and long documents with BART.
 
-## 🧠 Generative AI
+| Aspect | Detail |
+|---|---|
+| Stack | PyTorch, Hugging Face Transformers, BART, Streamlit, Docker |
+| Long text | Sentence-aligned, overlapping chunks, so nothing is silently cut off |
+| Evaluation | ROUGE on CNN/DailyMail against a lead-3 baseline |
+| Demo | [Open the live app](https://huggingface.co/spaces/samirthakur345/bart_summarizer_project) |
+| Repository | [View on GitHub](https://github.com/thakursamir0000-star/Abstractive-Text-Summarization-using-Transformers) |
 
-`LLMs` • `RAG` • `Embeddings` • `Prompt Engineering` • `AI Agents` • `Multi-Agent Systems`
-
-## 🔎 NLP
-
-`Hugging Face Transformers` • `BART` • `Semantic Search` • `Text Summarization`
-
-## 📊 Data & Analytics
-
-`Pandas` • `NumPy` • `Matplotlib`
-
-## 🗄️ Vector & Data Technologies
-
-`Vector Databases` • `Embeddings` • `Semantic Retrieval`
-
-## ⚙️ Backend & Application Development
-
-`FastAPI` • `Streamlit`
-
-## ☁️ Deployment & Infrastructure
-
-`Docker` • `Cloud AI Applications` • `MLOps`
-
-## 🔧 Development Tools
-
-`Git` • `GitHub` • `Jupyter Notebook` • `Kaggle`
+</details>
 
 ---
 
-# 📌 What I'm Currently Exploring
+## 📊 GitHub Analytics
 
-```text
-🤖 Building practical LLM applications
+<div align="center">
 
-🔎 Improving RAG pipelines and retrieval quality
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thakursamir0000-star&theme=tokyonight" width="49%" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thakursamir0000-star&theme=tokyonight" width="49%" alt="Top languages" />
 
-🧩 Learning AI agent and multi-agent workflows
+<img src="https://streak-stats.demolab.com/?user=thakursamir0000-star&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" width="60%" alt="GitHub streak" />
 
-⚙️ Exploring AI governance and trustworthy AI systems
+</div>
 
-☁️ Learning cloud deployment for AI applications
+---
 
-🚀 Understanding MLOps and production AI systems
+## 🏅 GitHub Trophies
+
+<div align="center">
+
+![Trophies](https://trophy.ryglcloud.net/?username=thakursamir0000-star&theme=algolia&no-frame=true&row=1&column=5&title=Commits,Stars,Followers,PullRequest,Repositories)
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+![Contribution activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thakursamir0000-star&theme=tokyonight)
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/thakursamir0000-star/thakursamir0000-star/output/github-contribution-grid-snake.svg)
+
+</div>
+
+---
+
+## 🎯 Current Focus
+
+```yaml
+Learning:
+  - Production AI systems
+  - Cloud deployment for AI applications
+  - MLOps
+  - AI governance
+Exploring:
+  - AI agents and multi-agent workflows
+  - RAG pipelines and retrieval quality
+  - LLM evaluation
+Goal: AI/ML Engineer building complete AI systems end-to-end
 ```
 
 ---
 
-# 🎯 My Goal
+## 📫 Connect With Me
 
-I want to grow as an **AI/ML Engineer** who can build complete AI systems end-to-end.
-
-```text
-Problem Understanding
-        ↓
-Data Collection & Processing
-        ↓
-Feature Engineering
-        ↓
-Model / LLM Development
-        ↓
-RAG / Agent Integration
-        ↓
-API & Application Development
-        ↓
-Deployment
-        ↓
-Monitoring & Evaluation
-```
+[![Gmail](https://img.shields.io/badge/Gmail-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thakursamir0000@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samir-thakur-829162381/)
+[![GitHub](https://img.shields.io/badge/GitHub-5B21B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thakursamir0000-star)
 
 ---
 
-# 📫 Let's Connect
+<div align="center">
 
-### 💼 LinkedIn
+*"Building practical AI systems, from experimentation to production."*
 
-**Samir Thakur**
-https://www.linkedin.com/in/samir-thakur-829162381/
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer)
 
-### 🐙 GitHub
-
-**thakursamir0000-star**
-https://github.com/thakursamir0000-star
-
-### 📧 Email
-
-**[thakursamir0000@gmail.com](mailto:thakursamir0000@gmail.com)**
-
----
-
-
-⭐ **Building practical AI systems and continuously learning how to take AI from experimentation to production.**
+</div>
