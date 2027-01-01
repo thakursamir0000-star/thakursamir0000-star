@@ -7,6 +7,7 @@
 ![IIIT Lucknow](https://img.shields.io/badge/MSc%20AI%20%26%20ML-IIIT%20Lucknow-6A0DAD?style=for-the-badge&logo=googlescholar&logoColor=white)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samir-thakur-829162381/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=netlify&logoColor=white)](https://samir-thakur.netlify.app)
 [![Email](https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thakursamir0000@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-5B21B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thakursamir0000-star)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-8A2BE2?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/samirthakur345)
@@ -21,16 +22,35 @@
 
 ## 👨‍💻 About Me
 
-I'm an **MSc Artificial Intelligence & Machine Learning student at IIIT Lucknow**, building practical AI systems and taking them **from experimentation to production**.
+I'm a **final-year M.Sc. AI & ML student at IIIT Lucknow** (CGPA 8.8, graduating June 2027). I build LLM apps, RAG systems and AI agents, then **test where they fail and fix the cause**.
 
-My core focus areas:
+- 💼 Three internships in AI and data science
+- 📈 Raised my multi-agent system from **78% to 96%** accuracy on a 43-question benchmark
+- ✅ In my last semester with no exams, and **open to full-time AI internships and jobs, starting immediately**
 
-- 🤖 Generative AI and LLM applications
-- 🔍 Retrieval-Augmented Generation (RAG) and semantic search
-- 🧠 AI agents and multi-agent systems
-- 📊 Machine Learning, Deep Learning and NLP
-- ⚙️ AI backends with FastAPI
-- 🚀 MLOps and production AI systems
+---
+
+## 💼 Experience
+
+| Role | Where | What I did |
+|---|---|---|
+| **AI Engineering Intern** | FinBizNet, Sep to Nov 2026 | Built the backend of an AI assistant with Google Gemini, Node.js and MongoDB, with answers from annual reports and checked citations |
+| **AI/ML Engineering Intern** | Lensara Technologies, Jun to Aug 2026 | Built a service that reads PDF, Word and scanned files, and a scorer that sends unsupported AI answers to a person for review |
+| **Data Science Intern** | Government of Uttar Pradesh, Sep 2025 to Mar 2026 | Worked in a team on river-flow forecasting for 367 river basins with LSTM and XGBoost |
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Result | Links |
+|---|---|---|---|
+| **🤖 Multi-Agent Data Analyst** | Five LangGraph agents that plan, calculate and check answers about your data. Also works as an MCP server. | Accuracy **78% → 96%** on a 43-question benchmark | [Live app](https://multi-agent-data-analyst-qyzldehynt3vfjoyjumvev.streamlit.app/) · [Code](https://github.com/thakursamir0000-star/multi-agent-data-analyst) |
+| **🌐 LLM Gateway** | One API for Groq, OpenRouter and Gemini, with fallback, rate limits, budgets and monitoring. FastAPI, PostgreSQL, Redis, Docker. | **437 tests**; tracks tokens, cost and latency for every call | [Demo video](https://drive.google.com/file/d/1EL4E7kpm1b9NwMxZKVpRxc1IzdKutJwF/view?usp=sharing) · [Code](https://github.com/thakursamir0000-star/LLM_Gateway) |
+| **📚 NovaBot** | Answers questions from any PDF book with page citations, and says so when the answer is not there. | **37 to 38 of 38** test questions answered correctly | [Live app](https://novabot-hmfpdexedmytfg6ikpju3p.streamlit.app/) · [Code](https://github.com/thakursamir0000-star/NovaBot) |
+| **🗄️ Text-to-SQL** | A fine-tuned 1.5B model that turns English into SQL and runs on a laptop CPU. | Accuracy **53% → 61%** on 2,147 Spider test questions | [Demo video](https://drive.google.com/file/d/1rVy6YfydEdTmbPMgTa4ORpx5-NWa3sNc/view?usp=sharing) · [Code](https://github.com/thakursamir0000-star/Text_to_SQL) |
+| **💳 AI Spend Insights** | Sorts bank transactions, flags unusual spending and answers questions, with personal details masked. | Accuracy **80% → 88.5%** on new merchants | [Live app](https://4svb3d4a3caa4seimrygxv.streamlit.app/) · [Code](https://github.com/thakursamir0000-star/spend-ai-) |
+| **🏘️ Gurgaon Real Estate** | Predicts property prices with a price range and reasons, plus a sector map and two recommenders. | R² **0.892** in 10-fold cross-validation (log price) | [Live app](https://real-estate-data-science-application-3gbgmpmtnuetxhuvrracam.streamlit.app/) · [Code](https://github.com/thakursamir0000-star/Real-Estate-Data-Science-Application) |
+| **📝 Text Summarization** | Summarizes articles and long documents with BART. | ROUGE-1 **43.8** against 41.8 for a simple baseline | [Live app](https://huggingface.co/spaces/samirthakur345/bart_summarizer_project) · [Code](https://github.com/thakursamir0000-star/Abstractive-Text-Summarization-using-Transformers) |
 
 ---
 
@@ -84,124 +104,7 @@ My core focus areas:
 | AI Agents | LangGraph orchestration, tool calling, MCP | [Multi-Agent Data Analyst](https://github.com/thakursamir0000-star/multi-agent-data-analyst) |
 | NLP | Transformers, abstractive summarization, ROUGE evaluation | [Text Summarization](https://github.com/thakursamir0000-star/Abstractive-Text-Summarization-using-Transformers) |
 | Machine Learning | Feature engineering, cross-validation, gradient boosting | [Real Estate](https://github.com/thakursamir0000-star/Real-Estate-Data-Science-Application) |
-| MLOps | DVC pipelines, experiment tracking | [ML Pipeline](https://github.com/thakursamir0000-star/MLOps_complete_MLpipeline) |
-
----
-
-## 🚀 Featured Projects
-
-<details>
-<summary><b>🌐 LLM Gateway — One API for Multiple LLM Providers</b></summary>
-<br>
-
-An OpenAI-compatible gateway that picks the model and provider for each request and falls back when a provider fails.
-
-| Aspect | Detail |
-|---|---|
-| Stack | FastAPI, PostgreSQL, Redis, Docker, Prometheus, Grafana |
-| Key features | Model routing, provider fallback, rate limits, daily budgets |
-| Observability | Tokens, cost, latency and route decision recorded for every call |
-| Status | Complete and tested locally; not deployed |
-| Demo | [Watch the video](https://drive.google.com/file/d/1EL4E7kpm1b9NwMxZKVpRxc1IzdKutJwF/view?usp=sharing) |
-| Repository | [View on GitHub](https://github.com/thakursamir0000-star/LLM_Gateway) |
-
-</details>
-
-<details>
-<summary><b>🗄️ Text-to-SQL — Fine-Tuned Small Language Model</b></summary>
-<br>
-
-Turns English questions into SQLite queries with a LoRA fine-tuned Qwen2.5-Coder-1.5B.
-
-| Aspect | Detail |
-|---|---|
-| Stack | Python, Qwen2.5-Coder, LoRA, GGUF quantization, Streamlit |
-| Result | 61.43% execution accuracy on the Spider test set (53.05% untuned) |
-| Serving | Runs on a laptop CPU, 2.93 s median, no API cost |
-| Demo | [Watch the video](https://drive.google.com/file/d/1rVy6YfydEdTmbPMgTa4ORpx5-NWa3sNc/view?usp=sharing) |
-| Repository | [View on GitHub](https://github.com/thakursamir0000-star/Text_to_SQL) |
-
-</details>
-
-<details>
-<summary><b>🤖 Multi-Agent Data Analyst</b></summary>
-<br>
-
-Upload a CSV or Excel file, ask questions in plain English, and specialized agents plan, compute, analyze and verify the answer.
-
-| Aspect | Detail |
-|---|---|
-| Stack | LangGraph, Groq, Streamlit, DuckDB, Pandas, MCP |
-| Agents | Planner, Coder, Analyst, Critic, plus human input when needed |
-| Safety | Generated code runs in a separate, killable process; SQL is read-only |
-| Demo | [Open the live app](https://multi-agent-data-analyst-qyzldehynt3vfjoyjumvev.streamlit.app/) |
-| Repository | [View on GitHub](https://github.com/thakursamir0000-star/multi-agent-data-analyst) |
-
-</details>
-
-<details>
-<summary><b>📚 NovaBot — AI Book Assistant</b></summary>
-<br>
-
-Upload any PDF book and get answers with citations to the pages they came from.
-
-| Aspect | Detail |
-|---|---|
-| Stack | Streamlit, ChromaDB, BM25, Sentence Transformers, Groq |
-| Retrieval | Hybrid search (BM25 + embeddings) with optional cross-encoder reranking |
-| Result | 37–38 of 38 evaluation questions answered correctly across runs |
-| Demo | [Open the live app](https://novabot-hmfpdexedmytfg6ikpju3p.streamlit.app/) |
-| Repository | [View on GitHub](https://github.com/thakursamir0000-star/NovaBot) |
-
-</details>
-
-<details>
-<summary><b>💳 AI Spend Insights Bot</b></summary>
-<br>
-
-A personal finance assistant that categorizes transactions, detects anomalies and answers questions about spending.
-
-| Aspect | Detail |
-|---|---|
-| Stack | Python, Pandas, Streamlit, Plotly, Groq, QLoRA |
-| Accuracy | Every number is computed in Pandas, not by the LLM |
-| Privacy | Personal identifiers are masked before text reaches the LLM |
-| Demo | [Open the live app](https://4svb3d4a3caa4seimrygxv.streamlit.app/) |
-| Repository | [View on GitHub](https://github.com/thakursamir0000-star/spend-ai-) |
-
-</details>
-
-<details>
-<summary><b>🏘️ Gurgaon Real Estate — Price Prediction &amp; Recommendations</b></summary>
-<br>
-
-An end-to-end data science project on about 3,500 property listings.
-
-| Aspect | Detail |
-|---|---|
-| Stack | Scikit-learn, XGBoost, Pandas, Plotly, Streamlit |
-| Features | Price ranges, prediction explanations, sector map, two recommenders |
-| Evaluation | 10-fold cross-validation |
-| Demo | [Open the live app](https://real-estate-data-science-application-3gbgmpmtnuetxhuvrracam.streamlit.app/) |
-| Repository | [View on GitHub](https://github.com/thakursamir0000-star/Real-Estate-Data-Science-Application) |
-
-</details>
-
-<details>
-<summary><b>📝 Abstractive Text Summarization using Transformers</b></summary>
-<br>
-
-Summarizes articles and long documents with BART.
-
-| Aspect | Detail |
-|---|---|
-| Stack | PyTorch, Hugging Face Transformers, BART, Streamlit, Docker |
-| Long text | Sentence-aligned, overlapping chunks, so nothing is silently cut off |
-| Evaluation | ROUGE on CNN/DailyMail against a lead-3 baseline |
-| Demo | [Open the live app](https://huggingface.co/spaces/samirthakur345/bart_summarizer_project) |
-| Repository | [View on GitHub](https://github.com/thakursamir0000-star/Abstractive-Text-Summarization-using-Transformers) |
-
-</details>
+| MLOps | Docker, CI with GitHub Actions, Prometheus and Grafana monitoring | [LLM Gateway](https://github.com/thakursamir0000-star/LLM_Gateway) |
 
 ---
 
